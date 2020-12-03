@@ -1,0 +1,77 @@
+# Museum art preview task
+Create angular app for previewing and editing art items info.
+
+## Tasks
+In order to have a fully functional app we need following tasks to be completed:
+
+1. Express API app 
+2. Angular app setup
+3. Service to consume data and implement API - local storage mechanism
+4. Tree component
+5. Detail preview component
+6. Art preview page
+7. Edit details page
+
+**NOTE**
+
+For each task give a rough estimate in engineer days (or hours) and sum estimate and send it back to our HR contact, before you start implementation. 
+Please read carefully task information and check mockups.
+
+### Express API
+In order to consume data within angular app you will need to use an express app API and local storage combination.
+For express app api you will create two endpoints:
+
+1. getCollection which will return data from tree.json file
+2. getCollectionById which will filter and return data from collection.json file
+
+**NOTE**
+
+You can copy and paste mock data in express app mock
+
+### Angular app setup
+In this task you need to setup angular app with needed dependencies and to setup basic app layout.
+In short angular app will use angular material for some components and forms, and [angular flex layout](https://github.com/angular/flex-layout) for app layout.
+
+Also you need to create folllowing app structure:
+- pages
+    - artPreview
+    - editItem
+- components
+    - treeComponent
+    - previewComponent
+- services
+    - mainService
+
+### Service to consume data
+In this task you need to implement a service that will consume data and implement a mechanism how to consume data.
+
+Once data are consumed by angular app via express API, you need to store them in local storage. 
+So in order to consume data, angular app needs first to check local storage and if there is no data to call an API endpoint.
+
+### Tree component
+In this task you will need to create a tree component for filtering museum art informations.
+
+This component will filter art info by next filters:
+1. Type filter (all or painting or potteries)
+2. Name filter (match by part of name)
+
+**NOTE**
+
+Please pay attention to match filter combinations. I.e. if filter type is "All" and filter name can be found in both categories (painting or potteries), then tree should be filtered on both types.
+But in case there is selected one type, other type items should be filtered out. I.e. if filter type is "Painting" and filter name is "Engl", then only items with type "painting" should be considered,
+and items with outher type should be filtered out.
+
+Mock for tree component is "2. Tree component"
+
+
+
+Basic layout will have two columns:
+
+1. First one with 
+
+
+
+
+## License
+[Wayseven](https://wayseven.com)
+
