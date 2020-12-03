@@ -39,6 +39,9 @@ Also you need to create folllowing app structure:
 - components
     - treeComponent
     - previewComponent
+- models
+    - artModel
+    - collectionModel
 - services
     - mainService
 
