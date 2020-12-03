@@ -29,7 +29,7 @@ For express app API you will create two endpoints:
 You can copy and paste mock data in express app mock
 
 ### Angular app setup
-In this task, you need to setup an angular app with needed dependencies and to setup a basic app layout.
+In this task, you need to set up an angular app with needed dependencies and to set up a basic app layout.
 In short angular app will use angular material for some components and forms, and [angular flex layout](https://github.com/angular/flex-layout) for app layout.
 
 Also you need to create folllowing app structure:
@@ -48,12 +48,19 @@ In this task, you need to implement a service that will consume data and impleme
 Once data are consumed by the angular app via express API, you need to store them in local storage. 
 So in order to consume data, the angular app needs first to check local storage, and if there is no data to call an API endpoint.
 
+The service needs to implement the following actions:
+1. "getCollection"
+2. "getItemById"
+3. "updateItem"
+
 ### Tree component
 In this task, you will need to create a tree component for filtering museum art information.
 
 This component will filter art info by the next filters:
 1. Type filter (all or painting or potteries)
 2. Name filter (match by part of an item name)
+
+Data for this component should be provided via the main service ("getCollection").
 
 **NOTE**
 
@@ -63,6 +70,23 @@ and items with other types should be filtered out.
 
 Mock for tree component:
 ![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20comp.jpg?raw=true)
+
+### Detail preview component
+In this task, you will create a Detail preview component, for previewing an item art data.
+
+This component will show the following data:
+1. Art image
+2. Art description (contains item title and short description)
+
+The layout for this component will be two rows:
+1. Art image 40% of space
+2. Art description 60% of space
+
+In the case of the "Art preview" page, the component will show the "Edit" button.
+Data for this component should be provided via the main service ("getItemById").
+
+Mock for Detail preview component:
+![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20comp.jpg?raw=true)
 
 
 
