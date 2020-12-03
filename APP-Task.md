@@ -69,7 +69,7 @@ But in case there is selected one type, other type items should be filtered out.
 and items with other types should be filtered out.
 
 Mock for tree component:
-![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20comp.jpg?raw=true)
+![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20component.jpg)
 
 ### Detail preview component
 In this task, you will create a Detail preview component, for previewing an item art data.
@@ -86,7 +86,7 @@ In the case of the "Art preview" page, the component will show the "Edit" button
 Data for this component should be provided via the main service ("getItemById").
 
 Mock for Detail preview component:
-![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20comp.jpg?raw=true)
+![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20component.jpg)
 
 
 
