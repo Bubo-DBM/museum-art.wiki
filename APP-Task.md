@@ -88,6 +88,27 @@ Data for this component should be provided via the main service ("getItemById").
 Mock for Detail preview component:
 ![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20component.jpg)
 
+### Art preview page
+In this task, you will implement interaction between tree component and parent page and preview component.
+
+By clicking an item in the tree component, the item gets highlighted and the details are shown in the preview component.
+
+Mock for the page:
+
+![Art preview page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20art%20preview.jpg)
+
+
+### Edit details page
+In this task, you will implement editing and storing updated item data.
+By accessing the page user will get a pre-populated form with the item data, on one side, and on the other side user will get a preview of the current state.
+
+The layout for the edit form and preview component is split into two equal columns.
+
+Edit form needs basic validation for inputs, an additional validation (like URL pattern) check is surplus. 
+
+Mock for the page:
+![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit%20detail%20page.jpg)
+
 
 
 
