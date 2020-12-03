@@ -73,7 +73,7 @@ Data for this component should be provided via the main service ("getCollection"
 
 **NOTE**
 
-Please pay attention to match filter combinations. I.e. if the filter type is "All" and the filter name can be found in both categories (painting or potteries), then the tree should be filtered on both types.
+Please pay attention to match filter combinations. I.e. if the filter type is "All" and the filter name can be found in both categories (painting or potteries - the type of the last node level), then the tree should be filtered on both types.
 But in case there is selected one type, other type items should be filtered out. I.e. if filter type is "Painting" and filter name is "Engl", then only items with type "painting" should be considered,
 and items with other types should be filtered out.
 
