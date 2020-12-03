@@ -1,4 +1,4 @@
-# Museum art preview task
+# Intro
 Create an angular app for previewing and editing art items info.
 
 ## Tasks
