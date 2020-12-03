@@ -61,7 +61,8 @@ Please pay attention to match filter combinations. I.e. if the filter type is "A
 But in case there is selected one type, other type items should be filtered out. I.e. if filter type is "Painting" and filter name is "Engl", then only items with type "painting" should be considered,
 and items with other types should be filtered out.
 
-Mock for tree component is "2. Tree component"
+Mock for tree component is "Tree component"
+![Tree component](https://raw.githubusercontent.com/Bubo-DBM/museum-art/main/screen%20tree%20comp.jpg)
 
 
 
