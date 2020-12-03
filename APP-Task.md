@@ -106,8 +106,11 @@ The layout for the edit form and preview component is split into two equal colum
 
 Edit form needs basic validation for inputs, an additional validation (like URL pattern) check is surplus. 
 
+After successfully save redirect the user to the "Art preview" page with the selected updated item for the tree and the preview component.
+
 Mock for the page:
-![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit%20details.jpg)
+
+![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit-preview%20details.jpg)
 
 
 
