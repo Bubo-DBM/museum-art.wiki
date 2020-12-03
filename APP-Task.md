@@ -112,8 +112,8 @@ Mock for the page:
 
 ![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit-preview%20details.jpg)
 
-
-
+## Testing
+Testing is not mandatory but it will be a great surplus.
 
 
 ## License
