@@ -21,8 +21,8 @@ Please read carefully task information and check mockups.
 In order to consume data within the angular app, you will need to use an express app API and local storage combination.
 For express app API you will create two endpoints:
 
-1. "getCollection" which will return data from the tree.json file
-2. "getCollectionById" which will filter and return data from the collection.json file
+1. "getCollection" which will return data from the [Tree](https://github.com/Bubo-DBM/museum-art/blob/main/tree.json) file
+2. "getCollectionById" which will filter and return data from the [Collection](https://github.com/Bubo-DBM/museum-art/blob/main/collection.json) file
 
 **NOTE**
 
