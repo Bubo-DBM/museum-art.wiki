@@ -62,7 +62,7 @@ But in case there is selected one type, other type items should be filtered out.
 and items with other types should be filtered out.
 
 Mock for tree component:
-![Tree component](https://raw.githubusercontent.com/Bubo-DBM/museum-art/main/screen%20tree%20comp.jpg)
+![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20comp.jpg?raw=true)
 
 
 
