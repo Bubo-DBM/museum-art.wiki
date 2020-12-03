@@ -107,7 +107,7 @@ The layout for the edit form and preview component is split into two equal colum
 Edit form needs basic validation for inputs, an additional validation (like URL pattern) check is surplus. 
 
 Mock for the page:
-![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit%20detail%20page.jpg)
+![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit%20details.jpg)
 
 
 
