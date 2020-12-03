@@ -17,7 +17,7 @@ In order to have a fully functional app we need the following tasks to be comple
 For each task give a rough estimate in engineer days (or hours) and sum estimate and send it back to our HR contact, before you start implementation. 
 Please read carefully task information and check mockups.
 
-### Express API
+### Express API [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In order to consume data within the angular app, you will need to use an express app API and local storage combination.
 For express app API you will create two endpoints:
 
@@ -28,7 +28,7 @@ For express app API you will create two endpoints:
 
 You can copy and paste mock data in express app mock
 
-### Angular app setup
+### Angular app setup [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In this task, you need to set up an angular app with needed dependencies and to set up a basic app layout.
 In short angular app will use angular material for some components and forms, and [angular flex layout](https://github.com/angular/flex-layout) for app layout.
 
@@ -45,7 +45,7 @@ Also you need to create folllowing app structure:
 - services
     - mainService
 
-### Service to consume data
+### Service to consume data [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In this task, you need to implement a service that will consume data and implement a mechanism for how to consume data.
 
 Once data are consumed by the angular app via express API, you need to store them in local storage. 
@@ -56,7 +56,7 @@ The service needs to implement the following actions:
 2. "getItemById"
 3. "updateItem"
 
-### Tree component
+### Tree component [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In this task, you will need to create a tree component for filtering museum art information.
 
 This component will filter art info by the next filters:
@@ -74,7 +74,7 @@ and items with other types should be filtered out.
 Mock for tree component:
 ![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20component.jpg)
 
-### Detail preview component
+### Detail preview component [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In this task, you will create a Detail preview component, for previewing an item art data.
 
 This component will show the following data:
@@ -91,7 +91,7 @@ Data for this component should be provided via the main service ("getItemById").
 Mock for Detail preview component:
 ![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20component.jpg)
 
-### Art preview page
+### Art preview page [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In this task, you will implement interaction between tree component and parent page and preview component.
 
 By clicking an item in the tree component, the item gets highlighted and the details are shown in the preview component.
@@ -101,7 +101,7 @@ Mock for the page:
 ![Art preview page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20art%20preview.jpg)
 
 
-### Edit details page
+### Edit details page [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 In this task, you will implement editing and storing updated item data.
 By accessing the page user will get a pre-populated form with the item data, on one side, and on the other side user will get a preview of the current state.
 
@@ -115,10 +115,10 @@ Mock for the page:
 
 ![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit-preview%20details.jpg)
 
-## Testing
+## Testing [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 Testing is not mandatory but it will be a great surplus.
 
 
-## License
+## License [to the top](https://github.com/Bubo-DBM/museum-art/wiki/APP-Task#museum-art-preview-task)
 [Wayseven](https://wayseven.com)
 
