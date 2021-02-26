@@ -9,6 +9,9 @@
 
 ### How to approach after you receive the invitation
 * Give a rough estimate for items and communicate it via email 
-* Create a separate repository or work on existing one
+* Create a separate repository or work on the existing one
 * Resolve the tasks (separate commit for each task)
 * Deliver code base or provide us with access to the repository for review
+
+
+### 
