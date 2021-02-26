@@ -14,4 +14,4 @@
 * Deliver code base or provide us with access to the repository for review
 
 
-### 
+### [Assignment details](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
