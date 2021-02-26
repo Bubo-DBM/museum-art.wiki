@@ -1,5 +1,3 @@
-Welcome to the museum-art wiki!
-
 ### General notes for the candidates:
 
 * You are free to choose the desired framework, tools, and technologies
