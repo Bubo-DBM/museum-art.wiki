@@ -1,16 +1,6 @@
 # Intro
 Create an app for previewing and editing art items info.
 
-## Tasks
-1. [Express API app](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#express-api) 
-2. [App setup](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#angular-app-setup)
-3. [Service to consume](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#service-to-consume-data)
-4. [Tree component](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#tree-component)
-5. [Detail preview component](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#detail-preview-component)
-6. [Art preview page](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#art-preview-page)
-7. [Edit details page](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details#edit-details-page)
-
-
 ### Task 1 - Express API
 In order to consume data within the app, you will need to use an express app API and local storage combination.
 For express app API you will create two endpoints:
