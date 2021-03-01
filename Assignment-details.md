@@ -12,7 +12,7 @@ For express app API you will create two endpoints:
 
 You can copy and paste mock data in express app mock
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ### Task 2 - The app setup
 In this task, you need to set up an app with needed dependencies and set up a basic app layout.
@@ -21,7 +21,7 @@ Note:
 _In case if chosen technology is **Angular **we recommend that the app usees angular material for some components and forms, and [angular flex layout](https://github.com/angular/flex-layout) for app layout._
 _In other cases, feel free to find a similar solution for the chosen technology._
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ### Task 3 - Consuming the data
 In this task, you need to add the capability to consume data the following actions:
@@ -33,7 +33,7 @@ In this task, you need to add the capability to consume data the following actio
 Once data are consumed by the app via express API, you need to store them in local storage. 
 So in order to consume data, the app needs first to check local storage, and if there is no data to call an API endpoint.
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ### Task 5 - Tree component
 In this task, you will need to create a tree component for filtering museum art information.
@@ -53,7 +53,7 @@ and items with other types should be filtered out.
 Mock for tree component:
 ![Tree component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20tree%20component.jpg)
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ### Task 6 - Detail preview component
 In this task, you will create a Detail preview component, for previewing an item art data.
@@ -72,7 +72,7 @@ Data for this component should be provided via the main service ("getItemById").
 Mock for Detail preview component:
 ![Detail preview component](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20detail%20component.jpg)
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ### Task 7 - Art preview page
 In this task, you will implement interaction between tree component and parent page and preview component.
@@ -83,7 +83,7 @@ Mock for the page:
 
 ![Art preview page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20art%20preview.jpg)
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ### Task 8 - Edit details page
 In this task, you will implement editing and storing updated item data.
@@ -99,7 +99,7 @@ Mock for the page:
 
 ![Edit detail page](https://github.com/Bubo-DBM/museum-art/blob/main/screen%20edit-preview%20details.jpg)
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
 ## Testing
 Testing is not mandatory but it will be a great surplus.
@@ -108,5 +108,5 @@ Testing is not mandatory but it will be a great surplus.
 ## License 
 [Wayseven](https://wayseven.com)
 
-[to the top](https://github.com/Bubo-DBM/museum-art/wiki/Museum-art-preview-Task#intro)
+[back to top](https://github.com/Bubo-DBM/museum-art/wiki/Assignment-details)
 
