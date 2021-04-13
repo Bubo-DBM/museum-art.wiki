@@ -1,7 +1,7 @@
 # Intro
 Create an app for previewing and editing art items info.
 
-### Task 1 - Express API
+### Task 1 - API
 To consume data within the app, you will need to create the API (and in case you choose to do, local storage combination).
 For API you will create a few endpoints:
 
