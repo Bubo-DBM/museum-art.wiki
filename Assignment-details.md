@@ -10,7 +10,7 @@ For API you will create a few endpoints:
 
 **NOTE**
 
-You can copy and paste mock data in express app mock
+You can copy and paste mock data in app mock
 
 ### Task 2 - The app setup
 In this task, you need to set up an app with needed dependencies and set up a basic app layout.
@@ -26,7 +26,7 @@ In this task, you need to add the capability to consume data the following actio
 3. "updateItem"
 
 ### Task 4 - Using the local storage
-Once data are consumed by the app via express API, you need to store them in local storage. 
+Once data are consumed by the app via API, you need to store them in local storage. 
 So in order to consume data, the app needs first to check local storage, and if there is no data to call an API endpoint.
 
 ### Task 5 - Tree component
