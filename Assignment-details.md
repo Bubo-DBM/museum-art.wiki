@@ -1,9 +1,9 @@
 # Intro
 Create an app for previewing and editing art items info.
 
-### Task 1 - Express API
-In order to consume data within the app, you will need to use an express app API and local storage combination.
-For express app API you will create two endpoints:
+### Task 1 - API
+To consume data within the app, you will need to create the API (and in case you choose to do, local storage combination).
+For API you will create a few endpoints:
 
 1. "getCollection" which will return data from the [Tree](https://github.com/Bubo-DBM/museum-art/blob/main/tree.json) file
 2. "getCollectionById" which will filter and return data from the [Collection](https://github.com/Bubo-DBM/museum-art/blob/main/collection.json) file
